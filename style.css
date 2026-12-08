@@ -1,0 +1,61 @@
+/* ===== Shared styles for all pages ===== */
+:root {
+  --purple-900: #2e1065;
+  --purple-700: #5b21b6;
+  --purple-600: #7c3aed;
+  --purple-500: #8b5cf6;
+  --purple-100: #ede9fe;
+  --purple-50:  #f5f3ff;
+  --white:      #ffffff;
+  --text:       #1f1b2e;
+  --muted:      #6b6785;
+  --danger:     #dc2626;
+  --success:    #16a34a;
+  --radius:     14px;
+  --shadow:     0 10px 30px rgba(91, 33, 182, 0.18);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  color: var(--text);
+  background: var(--purple-50);
+  line-height: 1.5;
+}
+
+a {
+  color: var(--purple-600);
+  text-decoration: none;
+}
+
+/* ===== Buttons ===== */
+.btn {
+  display: inline-block;
+  border: none;
+  cursor: pointer;
+  padding: 13px 26px;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--purple-600), var(--purple-700));
+  color: var(--white);
+  box-shadow: 0 6px 16px rgba(124, 58, 237, 0.35);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(124, 58, 237, 0.45);
+}
+
+.btn-block {
+  width: 100%;
+}
